@@ -10,6 +10,12 @@ Here is my text.
 
 ## Heading 2
 
+#Table of Contents
+1.[Topic1](#Topic-Title)
+2.[Topic2](#Topic-Title)
+
+
+
 ### Heading 3
 
 Questions or concerns? Contact me at [mknauth@oreilly.com](mailto:mknauth@oreillyauto.com)
