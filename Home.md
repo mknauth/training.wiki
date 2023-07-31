@@ -2,9 +2,11 @@
 
 Here is my text. 
 
-|col1|col2|col3|
---- | --- | ---
-| col1 text | col2 text| col3 text |
+|Information Type|Description|
+--- | ---
+|Concept|Provide conceptual information here.|
+|Task|Provide instructional information here.|
+|Reference|Provide any source material here.|
 
 ## Heading 2
 
