@@ -10,7 +10,7 @@ Here is my text.
 
 ## Heading 2
 
-#Table of Contents
+# Table of Contents
 
 1.[Topic1](#Topic-Title)
 2.[Topic2](#Topic-Title)
