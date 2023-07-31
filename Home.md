@@ -12,7 +12,7 @@ Here is my text.
 
 ### Heading 3
 
-[Questions or concerns? Contact me at](mailto:mknauth@oreillyauto.com)
+Questions or concerns? Contact me at[mknauth@oreilly.com](mailto:mknauth@oreillyauto.com)
 
 
 
