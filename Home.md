@@ -2,7 +2,6 @@
 
 1. [Topic1](#heading-1)
 2. [Topic2](#heading-2)
-![](IMG_92242.jpg)
 # Heading 1
 
 Here is my text. 
