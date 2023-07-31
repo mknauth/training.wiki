@@ -1,3 +1,8 @@
+# Table of Contents
+
+1.[Topic1](#Topic-Title)
+2.[Topic2](#Topic-Title)
+
 # Heading 1
 
 Here is my text. 
@@ -9,11 +14,6 @@ Here is my text.
 |Reference|Provide any source material here.|
 
 ## Heading 2
-
-# Table of Contents
-
-1.[Topic1](#Topic-Title)
-2.[Topic2](#Topic-Title)
 
 
 
