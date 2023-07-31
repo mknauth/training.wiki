@@ -1,7 +1,6 @@
 # Table of Contents
 
 1.[Topic1](#Topic-Title)
-
 2.[Topic2](#Topic-Title)
 
 # Heading 1
